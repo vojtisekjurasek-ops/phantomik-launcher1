@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phantomíkův launcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <nav id="sidebar">
+      <div class="logo">👻 Phantomíkův launcher</div>
+      <button class="nav-btn" data-act="nav" data-view="library">▦ Knihovna</button>
+      <button class="nav-btn" data-act="nav" data-view="discover">⌕ Objevit</button>
+      <button class="nav-btn" data-act="nav" data-view="skins">☺ Skiny</button>
+      <div class="spacer"></div>
+      <button class="nav-btn" data-act="nav" data-view="account">⚙ Účet a nastavení</button>
+      <div id="who" class="who"></div>
+    </nav>
+    <main id="view"></main>
+  </div>
+  <div id="statusbar"></div>
+  <div id="toasts"></div>
+  <div id="modal-root"></div>
+  <script src="app.js"></script>
+</body>
+</html>

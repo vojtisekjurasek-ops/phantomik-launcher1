@@ -1,0 +1,18 @@
+{
+  "name": "phantomik-launcher",
+  "productName": "PhantomikLauncher",
+  "version": "1.0.0",
+  "description": "Jednoduchý Minecraft launcher inspirovaný Modrinth App",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "start:linux": "electron . --no-sandbox"
+  },
+  "dependencies": {
+    "minecraft-launcher-core": "^3.18.2",
+    "msmc": "^5.0.5"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11"
+  }
+}
